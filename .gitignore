@@ -1,0 +1,7 @@
+.vscode/
+lib
+build
+bin
+
+**/node_modules
+**/.vs
